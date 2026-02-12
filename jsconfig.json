@@ -1,0 +1,50 @@
+{
+  "compilerOptions": {
+    "checkJs": true,
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "node",
+    "resolveJsonModule": true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "strict": false,
+    "types": [
+      "bun-types"
+    ],
+    "noImplicitAny": true,
+    "maxNodeModuleJsDepth": 0,
+    "paths": {
+      "@shared/*": [
+        "./shared/*"
+      ],
+      "@database/*": [
+        "./server/database/*"
+      ],
+      "@server/*": [
+        "./server/*"
+      ],
+      "@components/*": [
+        "./src/components/*"
+      ],
+      "@styles/*": [
+        "./src/styles/*"
+      ]
+    }
+  },
+  "include": [
+    "index.js",
+    "server",
+    "shared",
+    "src",
+    "scripts"
+  ],
+  "exclude": [
+    "node_modules",
+    "node_modules/**/*",
+    "**/node_modules",
+    "**/node_modules/**",
+    "manual/_book",
+    "scripts/data"
+  ]
+}

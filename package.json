@@ -1,0 +1,21 @@
+{
+  "name": "simoji",
+  "main": "index.js",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@biomejs/biome": "2.2.6",
+    "@types/bun": "1.2.23"
+  },
+  "scripts": {
+    "check": "bun run biome:check && bun run types:check",
+    "biome:check": "bunx --bun biome check",
+    "biome:fix": "bunx --bun biome check --write",
+    "types:check": "bunx tsc --noEmit --project jsconfig.json"
+  },
+  "dependencies": {
+    "esbuild": "0.24.0",
+    "hono": "4.10.4",
+    "lit": "3.3.1"
+  }
+}
