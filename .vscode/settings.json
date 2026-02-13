@@ -4,4 +4,7 @@
     "bun.runtime": "/users/paulf/.bun/bin/bun",
     "bun.debugTerminal.enabled": true,
     "bun.debugTerminal.stopOnEntry": false,
+    "editor.codeActionsOnSave": {
+        "source.organizeImports.biome": "explicit"
+    }
 }
